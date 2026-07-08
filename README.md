@@ -9,6 +9,10 @@
 # УСТАНОВКА ВЕРСИИ ЯДРА 6.12
 
 # 1. Подключить зафиксированную ветку интернет-репозитория Astra Linux, для этого в файле /etc/apt/sources.list добавить строку: 
+    nano /etc/apt/sources.list
+
+
+
     deb https://dl.astralinux.ru/astra/frozen/1.8_x86-64/1.8.2/main-repository/ 1.8_x86-64 contrib main non-free non-free-firmware
 
 
