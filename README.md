@@ -33,5 +33,13 @@
   <img width="1923" height="1032" alt="INSTALL" src="https://github.com/user-attachments/assets/59b7bbdc-5352-4bd6-bd94-33b113347d21" />
 
 
-   # 4. После завершения установки перезагрузите систему, чтобы загрузиться с новым ядром:
+# 4. После завершения установки перезагрузите систему, чтобы загрузиться с новым ядром:
       **sudo reboot**
+
+# После перезагрузки проверяем версию ядра коммандой:
+      **uname -r**
+
+
+<img width="1280" height="750" alt="UNAME" src="https://github.com/user-attachments/assets/064b59e9-c6c9-42e3-9ef2-b7fcb630c0df" />
+
+      
