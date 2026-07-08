@@ -19,11 +19,19 @@
     
 # 2. # Выполнить повторную синхронизацию файлов описаний пакетов с их источником: 
         **sudo apt update**
+
+
+   <img width="1917" height="1023" alt="UPDATE" src="https://github.com/user-attachments/assets/6694d173-8840-4a04-ba90-0ec7264ed55b" />
+
         
 # 3. Комманды для установки метапакетов ядра 6.12-generic или -hardened:
         **sudo apt install linux-6.12**
         **sudo apt install linux-6.12-generic**
         **sudo apt install linux-6.12-hardened**
 
-# 4. После завершения установки перезагрузите систему, чтобы загрузиться с новым ядром:
+        
+  <img width="1923" height="1032" alt="INSTALL" src="https://github.com/user-attachments/assets/59b7bbdc-5352-4bd6-bd94-33b113347d21" />
+
+
+   # 4. После завершения установки перезагрузите систему, чтобы загрузиться с новым ядром:
       **sudo reboot**
