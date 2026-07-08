@@ -8,8 +8,14 @@
 
 # УСТАНОВКА ВЕРСИИ ЯДРА 6.12
 
-# 1. Подключить зафиксированную ветку интернет-репозитория Astra Linux, для этого в файле /etc/apt/sources.list добавить строки: 
+# 1. Подключить зафиксированную ветку интернет-репозитория Astra Linux, для этого в файле /etc/apt/sources.list добавить строку: 
     **deb https://dl.astralinux.ru/astra/frozen/1.8_x86-64/1.8.2/main-repository/ 1.8_x86-64 contrib main non-free non-free-firmware**
+
+
+<img width="1919" height="1027" alt="NANO" src="https://github.com/user-attachments/assets/d69907a1-6c7c-4f76-bbc8-1d9d8e94e955" />
+
+
+    
     
 # 2. # Выполнить повторную синхронизацию файлов описаний пакетов с их источником: 
         **sudo apt update**
@@ -18,3 +24,6 @@
         **sudo apt install linux-6.12**
         **sudo apt install linux-6.12-generic**
         **sudo apt install linux-6.12-hardened**
+
+# 4. После завершения установки перезагрузите систему, чтобы загрузиться с новым ядром:
+      **sudo reboot**
