@@ -14,6 +14,6 @@
 2. Выполнить повторную синхронизацию файлов описаний пакетов с их источником: 
     **sudo apt update**
 3. Комманды для установки метапакетов ядра 6.12-generic или -hardened:
-    **sudo apt install linux-6.12
-    sudo apt install linux-6.12-generic
-    sudo apt install linux-6.12-hardened**
+    **sudo apt install linux-6.12**
+    **sudo apt install linux-6.12-generic**
+    **sudo apt install linux-6.12-hardened**
